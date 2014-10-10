@@ -2,6 +2,7 @@ Welcome to the ownCloud-SMS-App wiki!
 
 # App rights
 ownCloud SMS access to some useful datas:
+
 * SMS messages
 * Notifications
 * Network
