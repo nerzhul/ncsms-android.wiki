@@ -1,7 +1,7 @@
-Welcome to the ownCloud-SMS-App wiki!
+Welcome to the Nextcloud-SMS-App wiki!
 
 # App rights
-ownCloud SMS access to some useful datas:
+Nextcloud SMS access to some useful datas:
 
 * SMS messages
 * Notifications
