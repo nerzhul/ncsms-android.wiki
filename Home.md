@@ -8,7 +8,7 @@ ownCloud SMS access to some useful datas:
 * Network
 
 # App installation
-To use Android Application, install it from  [Google Play Store](https://play.google.com/store/apps/details?id=fr.unix_experience.owncloud_sms)
+To use Android Application, install it from  [F-Droid](https://f-droid.org/packages/fr.unix_experience.owncloud_sms/)
 
 Go to Android **Settings**, select **Add Account** and **ownCloud-SMS**.
 
