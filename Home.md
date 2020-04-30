@@ -18,7 +18,7 @@ Type your login and your password, and wait for the login.
 That's all.
 
 # App parameters
-When an account was created, go back to **Settings** and select **ownCloud-SMS**.
+When an account was created, go back to **Settings** and select **Nextcloud-SMS**.
 
 You can select the following parameters:
 
