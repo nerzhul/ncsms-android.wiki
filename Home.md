@@ -1,15 +1,20 @@
-Welcome to the Nextcloud-SMS-App wiki!
-
-# App rights
-Nextcloud SMS access to some useful datas:
+# Android Permissions Required
 
 * SMS messages
 * Notifications
 * Network
 
-# App installation
-To use the Android Application, install it from  [F-Droid](https://f-droid.org/packages/fr.unix_experience.owncloud_sms/).
+# Downloading and Installation of the App Package (.apk)
+## Manually
+The end-user should be explained what URL to acquire the .apk file, and how to verify its integrity.
 
+## Using F-Droid
+Android Application, install it from  [F-Droid](https://f-droid.org/packages/fr.unix_experience.owncloud_sms/).
+
+# Updates and Versioning
+The end-user should have an explanation of how the app is versioned, and a high-level overview of the update process.
+
+# Quick Start
 Go to Android **Settings**, select **Add Account** and **Nextcloud-SMS**.
 
 Now set your server URL like this: **https://nextcloud.example.org/**. If Nextcloud is hosted under a subdirectory, you can set it to https://nextcloud.example.org/nextcloud, for example.
