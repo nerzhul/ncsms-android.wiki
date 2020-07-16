@@ -4,7 +4,7 @@
 * Notifications
 * Network
 
-# Downloading and Installation of the App Package (.apk)
+# Download and Installation of the App Package (.apk)
 ## Manually
 The end-user should be explained what URL to acquire the .apk file, and how to verify its integrity.
 
