@@ -1,4 +1,4 @@
-#App rights
+# App rights
 
 Nextcloud SMS access to some useful datas:
 
