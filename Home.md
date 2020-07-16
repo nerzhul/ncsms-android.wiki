@@ -2,9 +2,9 @@
 
 Nextcloud SMS access to some useful datas:
 
-    * SMS messages
-    * Notifications
-    * Network
+ * SMS messages
+ * Notifications
+ * Network
 
 # App installation
 
